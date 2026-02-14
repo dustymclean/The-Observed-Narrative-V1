@@ -1,0 +1,7 @@
+{
+  "name": "The Observed Narrative - Will Grigsby Photography",
+  "description": "A high-end, $25,000-value professional photography ecosystem featuring a sovereign darkroom portal, automated licensing, and AI-powered workflow for Will Grigsby.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
